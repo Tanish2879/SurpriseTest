@@ -1,0 +1,87 @@
+@use "variables" as *;
+
+.header{
+
+    margin: 1rem 3.1rem 0 3.1rem;
+    width: auto;
+
+    &__wrapper{
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap:10rem;
+    }
+
+    &__logo{
+        display: flex;
+        align-items: center;
+        gap: 0.5rem;
+        width: auto;
+        height: auto;
+        
+
+        
+        &-item-icon{
+        height:2rem;
+        width: 2rem;
+        cursor: pointer;
+
+        }
+        &-item-title{
+            font-size: 1.7rem;
+            font-weight: 600;
+            cursor: pointer;
+            &-link{
+                text-decoration: none;
+                color: black;
+            }
+        }
+    }
+
+    &__searchbar{
+        width: auto;
+        position: relative;
+        &-section{
+            display: flex;
+
+            &-input{
+                width: 40rem;
+                background-color: $Tertiary;
+                border:none;
+                border-radius: 0.7rem;
+                padding: 0.7rem;
+                font-size: 1rem ;
+
+                &-icon{
+                position: absolute;
+                width: auto;
+                top: 0.50rem;
+                right: 1.15rem;
+
+            }
+            
+
+            }
+        }
+
+    }
+
+    &__account{
+        display: flex;
+        align-items: center;
+        gap:2rem;
+        cursor: pointer;
+
+    }
+    &__cart{
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        gap:0.5rem;
+        font-weight: 550;
+        cursor: pointer;
+    }
+
+    
+}
+

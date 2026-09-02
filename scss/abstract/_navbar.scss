@@ -1,0 +1,28 @@
+.navbar{
+
+    margin: 1rem 3.1rem 0 3.1rem;
+    width: auto;
+    &__links{
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        gap:2rem;
+
+
+        &-items{
+            list-style: none;
+            font-weight: 400;
+            cursor: pointer;
+
+            &-link{
+                text-decoration: none;
+                color: black;
+            }
+
+
+        }
+    }
+
+
+
+}
